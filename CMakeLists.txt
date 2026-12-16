@@ -30,6 +30,7 @@ if ( ament_cmake_ros_FOUND )
   find_package(rclcpp REQUIRED)
   find_package(rcl_interfaces REQUIRED)
   find_package(spdlog_vendor REQUIRED)
+  find_package(spdlog REQUIRED)
   find_package(rosidl_default_generators REQUIRED)
 
   # Create the required messages and services to get and set the logger levels
@@ -97,6 +98,7 @@ if ( ament_cmake_ros_FOUND )
   ament_export_targets(export_${PROJECT_NAME} HAS_LIBRARY_TARGET)
   ament_export_dependencies(
     spdlog_vendor
+    spdlog
     rclcpp
     rcl_interfaces
     rosidl_default_runtime
